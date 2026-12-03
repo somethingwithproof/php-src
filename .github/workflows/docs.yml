@@ -24,7 +24,7 @@ jobs:
         run: make -C docs check-formatting
       - name: Publish
         if: github.event_name == 'push'
-        uses: sphinx-notes/pages@3b962c125b2db7b1f5194d949873fa46d6101d0f # v3.7
+        uses: sphinx-notes/pages@3b962c125b2db7b1f5194d949873fa46d6101d0f # 3.7
         with:
           checkout: false
           documentation_path: docs/source

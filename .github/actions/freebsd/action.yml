@@ -10,7 +10,7 @@ runs:
   using: composite
   steps:
     - name: FreeBSD
-      uses: vmactions/freebsd-vm@v1
+      uses: vmactions/freebsd-vm@811efaaac0668df8bfb8308c3ec997b5ab50037b # v1
       with:
         release: '13.5'
         usesh: true
